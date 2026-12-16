@@ -1311,6 +1311,17 @@
         "takeaway": "yes"
       }
     },
+        {
+      "displayName": "Burger Factory",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Burger Factory",
+        "brand:wikidata": "Q...",
+        "cuisine": "burger",
+        "name": "Burger Factory"
+      }
+    },
     {
       "displayName": "Burger & Lobster",
       "id": "burgerandlobster-513426",
